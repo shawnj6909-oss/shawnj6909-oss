@@ -60,6 +60,32 @@ TypeScript · Node 20 · Claude (Anthropic SDK, Haiku 4.5 for phone latency) · 
 
 ---
 
+## Gemba — voice-powered AI facilitation for process improvement workshops
+
+Map any business process in under 30 minutes — no consultants, no sticky notes, no wasted meetings.
+
+![Gemba — Kaizen Workshop in session](gemba-workshop.jpg)
+
+Most SMBs know their operations are broken; they just can't afford to fix them. A traditional process consultant costs $5,000–$15,000 per engagement, and a Lean Six Sigma expert takes weeks to map a workflow. Gemba is an AI facilitator that conducts a structured discovery session with your team — live, via voice — and produces a complete swimlane process map automatically. You speak; it listens, probes, and guides. The whole session takes 20–30 minutes, and the output is production-ready.
+
+**Why it's a multiplier for SMB automation:** you cannot automate a process you don't understand, and most SMBs can't tell you their process — it only exists in someone's head. The traditional path (discovery meeting, a week of documentation, two rounds of review) takes 3–4 weeks before a line of code is written. Gemba compresses discovery into a single session, so automation engagements can be scoped and priced the same day. You walk out with every step documented, every role identified, every tool named, and every handoff and bottleneck flagged.
+
+**The seven critical questions:** every session is built around the seven questions a Lean expert would ask, in order — what triggers the process; the step-by-step walkthrough; who does each step and with what tool; where the handoffs are; where things slow down or get stuck; where errors and rework happen; and the one thing you'd fix tomorrow. The facilitator covers all seven in depth, without letting the client skip ahead or give vague answers.
+
+**Key features:**
+
+- **Voice-native facilitation** — the AI joins via microphone, meeting audio capture (Google Meet, Zoom, Teams), or direct dial-in via Twilio. Natural, short sentences — it sounds like a senior consultant, not a script.
+- **Seven-stage guided slideshow** — a structured deck tracks the conversation in real time, each stage mapping to one or more of the seven questions.
+- **Progressive process card & swimlane generation** — a process card builds incrementally on screen during the session, then crystallizes into a complete swimlane diagram: every stakeholder in their own lane, every step, handoff, decision point, and pain point, with estimated time per step. Reviewable, regeneratable with feedback, and printable.
+- **Document upload & analysis** — drop in PDFs, Word, Excel, or images before or during the session; Gemba reconstructs the current process from the materials, so the facilitator has full context before a word is spoken.
+- **Live transcript with role separation** — every word captured and separated by speaker (Facilitator, You, system events), downloadable at any time.
+
+**Who it's for:** automation consultants running discovery in 30 minutes instead of 3 weeks; operations managers documenting processes without a consultant; no-code builders who need the blueprint before building in Make, Zapier, or n8n; fractional COOs standardizing discovery across clients; SMB owners finding the one bottleneck worth fixing first.
+
+**Tech stack:** React + TypeScript + Vite · Tailwind CSS v4 · OpenAI Realtime API (WebRTC) for voice · GPT-4o for AI facilitation · Google Gemini for process-map generation · GPT-4o mini for document analysis · Framer Motion · Twilio Programmable Voice for dial-in.
+
+---
+
 ## Other work
 
 - **[Ownly](https://github.com/shawnj6909-oss/ownly-network-website)** — website built with React + TypeScript + Vite + Tailwind.
